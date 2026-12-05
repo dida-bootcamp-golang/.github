@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐹 Dida Bootcamp Golang
+# Dida Bootcamp Golang
 
 Catatan perjalanan belajar **Go Backend Development** — dari dasar sampai REST API.
 
@@ -12,21 +12,21 @@ Catatan perjalanan belajar **Go Backend Development** — dari dasar sampai REST
 
 ---
 
-## 📚 Daftar Tugas
+## Daftar Tugas
 
 | No | Repo | Materi | Topik |
 |----|------|--------|-------|
 | 01 | [tugas-01-simple-user-api](https://github.com/dida-bootcamp-golang/tugas-01-simple-user-api) | Fundamental Go & Backend Development | variable, loop, function, error handling, struct & method, package, HTTP server |
 | 02 | [tugas-02-simple-crud-product](https://github.com/dida-bootcamp-golang/tugas-02-simple-crud-product) | Membangun REST Service dengan Go | CRUD in-memory, JSON encoding/decoding, validasi, filtering & pagination |
 
-> Tugas berikutnya akan ditambahkan seiring pertemuan bootcamp berjalan.
+Tugas berikutnya akan ditambahkan seiring pertemuan bootcamp berjalan.
 
-## 🛠️ Tools
+## Tools
 
 - **Go** (standard library: `net/http`, `encoding/json`)
 - **Bruno** untuk testing API — tiap repo punya folder `bruno/`
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 ```bash
 git clone https://github.com/dida-bootcamp-golang/<nama-repo>.git
